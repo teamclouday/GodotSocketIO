@@ -18,7 +18,3 @@ Be aware that by default socket.io server uses `/socket.io/` suffix in url. So f
 
 - [engine.io-protocol](https://github.com/socketio/engine.io-protocol)
 - [socket.io-protocol](https://github.com/socketio/socket.io-protocol)
-
-## Limitations
-
-Does not support binary data transfer. You're welcome to open pull request for this.
